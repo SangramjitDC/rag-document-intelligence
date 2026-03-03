@@ -1,0 +1,7 @@
+Sourcedesk Global provides outsourced operations support for growing companies. The team helps clients with lead qualification, customer support workflows, and process documentation. A major goal is to reduce manual work by automating repetitive steps and improving response time.
+
+
+In Q1 2026, the operations team noticed that inbound requests were increasing, but the response quality was inconsistent. To fix this, they created a standardized knowledge base containing policies, SOPs, and common troubleshooting steps. They also added tagging so documents could be grouped by department such as Sales Ops, Customer Support, and Finance.
+
+
+A prototype AI assistant was built to answer questions using the knowledge base. When a user asks a question, the system retrieves the most relevant sections from the documents and uses them as context to generate an answer. If the information is not present in the knowledge base, the assistant should reply that it does not know and recommend which document to add or update.
